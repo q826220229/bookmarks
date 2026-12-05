@@ -1,0 +1,771 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE xbel PUBLIC "+//IDN python.org//DTD XML Bookmark Exchange Language 1.0//EN//XML" "http://pyxml.sourceforge.net/topics/dtds/xbel.dtd">
+<xbel version="1.0">
+<!--- highestId :255: for Floccus bookmark sync browser extension -->
+
+<bookmark href="https://translate.google.com/" id="1">
+  <title>翻译</title>
+</bookmark>
+<folder id="2">
+  <title>汉得信息</title>
+  <bookmark href="http://asc.hand-china.com/pms/" id="6">
+    <title>HAND PMS</title>
+  </bookmark>
+  <bookmark href="http://hkms.hand-china.com/sys/portal/page.jsp" id="7">
+    <title>主页（汉得信息技术股份有限公司）</title>
+  </bookmark>
+  <bookmark href="http://app.hand-china.com/hrms/main.screen" id="8">
+    <title>HRMS Aurora</title>
+  </bookmark>
+  <bookmark href="https://console.huilianyi.com/#/erp_invoice/list" id="9">
+    <title>汇联易 | 领先的一站式商旅及费用报销SaaS解决方案</title>
+  </bookmark>
+  <bookmark href="https://rdc.hand-china.com/index.php?m=my&amp;f=index" id="10">
+    <title>我的地盘 - 禅道</title>
+  </bookmark>
+  <bookmark href="http://eip.hand-china.com/" id="11">
+    <title>个人门户 - 汉得门户</title>
+  </bookmark>
+  <bookmark href="http://nexus.saas.hand-china.com/" id="12">
+    <title>Nexus Repository Manager</title>
+  </bookmark>
+  <bookmark href="https://wiki.choerodon.com.cn/bin/view/O-Choerodon/P-HAP%E6%A1%86%E6%9E%B6%E7%BB%84/HAP4.0%E5%BC%80%E5%8F%91%E6%89%8B%E5%86%8C/" id="13">
+    <title>HAP4.0开发手册 - XWiki</title>
+  </bookmark>
+  <bookmark href="http://hzerodoc.saas.hand-china.com/zh/docs/" id="14">
+    <title>Hzero平台文档</title>
+  </bookmark>
+  <bookmark href="http://hzerodevb.saas.hand-china.com/oauth/login" id="15">
+    <title>HZERO-dev</title>
+  </bookmark>
+  <bookmark href="http://api.choerodon.com.cn/oauth/login" id="104">
+    <title>Choerodon</title>
+  </bookmark>
+  <bookmark href="https://code.choerodon.com.cn/dashboard/projects" id="105">
+    <title>猪齿鱼 · GitLab</title>
+  </bookmark>
+  <bookmark href="https://api.choerodon.com.cn/oauth/login" id="106">
+    <title>Choerodon | 多云应用技术集成平台</title>
+  </bookmark>
+  <bookmark href="http://asc.hand-china.com/portal/api/public/hrmsEmployeeV/queryEmp?queryEmp=jQuery21405839156374341967_1516792289659&amp;employeeCode=12358" id="107">
+    <title>asc.hand-china.com/portal/api/public/hrmsEmployeeV/queryEmp?queryEmp=jQuery21405839156374341967_1516792289659&amp;employeeCode=12358</title>
+  </bookmark>
+  <bookmark href="https://www.git-scm.com/book/zh/v2" id="108">
+    <title>Git - Book</title>
+  </bookmark>
+  <bookmark href="https://rdc.hand-china.com/gitlab/HAP/hap/tags/3.5.5-RELEASE" id="109">
+    <title>HAP</title>
+  </bookmark>
+  <bookmark href="https://v2.cloopm.com/#/iam/accountSecurityManagement?type=organization&amp;id=32&amp;name=%E7%94%84%E4%BA%91SRM%E5%9F%BA%E7%A1%80%E8%BF%90%E7%BB%B4&amp;organizationId=32" id="110">
+    <title>燕千云</title>
+  </bookmark>
+  <bookmark href="https://open.hand-china.com/document-center/doc/component/401/10259" id="111">
+    <title>汉得开放平台</title>
+  </bookmark>
+  <folder id="112">
+    <title>Project</title>
+    <folder id="124">
+      <title>华润置地</title>
+      <bookmark href="https://rentopsdev.crland.com.cn/login" id="142">
+        <title>有巢运营系统DEV</title>
+      </bookmark>
+      <bookmark href="https://ris.crland.com.cn/" id="143">
+        <title>有巢运营系统prod</title>
+      </bookmark>
+      <bookmark href="https://kibana.saas.crland.com.cn/app/kibana#/discover?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:now-7d,mode:quick,to:now))&amp;_a=(columns:!(_source),index:&apos;crlandrentoperate.dev*&apos;,interval:auto,query:(match_all:()),sort:!(&apos;@timestamp&apos;,desc))" id="144">
+        <title>Kibana</title>
+      </bookmark>
+      <bookmark href="https://portal.devops.crland.com.cn/#/agile/backlog?type=project&amp;id=14&amp;name=%E9%95%BF%E7%A7%9F%E5%85%AC%E5%AF%93%E9%A1%B9%E7%9B%AE&amp;organizationId=2" id="145">
+        <title>猪齿鱼平台</title>
+      </bookmark>
+      <bookmark href="http://code.saas.crland.com.cn/groups/crland-youtha" id="146">
+        <title>华润置地-长租公寓项目 · GitLab</title>
+      </bookmark>
+      <bookmark href="http://youtha-dev.crland.com.cn/" id="147">
+        <title>华润置地长租公寓门户PC</title>
+      </bookmark>
+      <bookmark href="https://vpn.crc.com.cn/por/service.csp?showsvc=1&amp;autoOpen=1&amp;rnd=gdklgdnhpom" id="148">
+        <title>华润集团vpn</title>
+      </bookmark>
+      <bookmark href="https://device.dding.net/" id="149">
+        <title>云丁设备管理</title>
+      </bookmark>
+      <bookmark href="https://help.aliyun.com/product/44282.html" id="150">
+        <title>短信服务-阿里云</title>
+      </bookmark>
+      <bookmark href="http://openapi.zufangzi.com/api" id="151">
+        <title>贝壳api</title>
+      </bookmark>
+      <bookmark href="http://doc.dreammakerteam.com/#/doc?doc=docInfo" id="193">
+        <title>蘑菇Open Api接口文档</title>
+      </bookmark>
+      <bookmark href="https://hmap.hand-china.com/hippius-api/10017.html#%E5%88%9B%E5%BB%BA%E6%88%90%E5%91%98%E6%88%96%E8%80%85%E6%9B%B4%E6%96%B0%E6%88%90%E5%91%98" id="194">
+        <title>海马汇 | Hippius | API</title>
+      </bookmark>
+      <bookmark href="https://pay.weixin.qq.com/wiki/doc/api/app/app.php?chapter=8_3" id="195">
+        <title>【微信支付】APP支付开发者文档</title>
+      </bookmark>
+      <bookmark href="https://grafana.devops.crland.com.cn/d/kausncd/aliyun-pod?orgId=1&amp;var-namespace=aliyun-youtha-prod&amp;var-pod=All&amp;from=now-2d&amp;to=now" id="196">
+        <title>系统监控</title>
+      </bookmark>
+    </folder>
+    <folder id="125">
+      <title>腾讯音乐</title>
+      <bookmark href="http://relay.tmeoa.com/#/" id="152">
+        <title>XABC</title>
+      </bookmark>
+      <bookmark href="http://contract.test.tmeoa.com/" id="153">
+        <title>合同管理系统test</title>
+      </bookmark>
+      <bookmark href="http://budget.dev.tmeoa.com/" id="154">
+        <title>预算控制平台dev</title>
+      </bookmark>
+      <bookmark href="http://budget.uat.tmeoa.com/" id="155">
+        <title>预算控制平台uat</title>
+      </bookmark>
+    </folder>
+    <folder id="126">
+      <title>永辉超市</title>
+      <bookmark href="http://gateway.p2a.dev1.yonghui.cn/swagger/swagger-ui.html" id="156">
+        <title>Swagger UI</title>
+      </bookmark>
+      <bookmark href="http://gateway.p2a.sit.yonghui.cn/swagger/swagger-ui.html" id="157">
+        <title>Swagger UI test</title>
+      </bookmark>
+      <bookmark href="http://p2a-prod.gateway.gw.yonghui.cn/swagger/swagger-ui.html#/" id="158">
+        <title>Swagger UI prod</title>
+      </bookmark>
+      <bookmark href="http://itwork.yonghui.cn/#/" id="159">
+        <title>ITWork | 永辉IT效能平台</title>
+      </bookmark>
+      <bookmark href="http://p2a-dec.front.devgw.yonghui.cn/" id="160">
+        <title>慧资产-dev</title>
+      </bookmark>
+      <bookmark href="http://front.p2a.sit.yonghui.cn/workplace" id="161">
+        <title>永辉sit环境</title>
+      </bookmark>
+      <bookmark href="http://p2a-uat.gateway.sitgw.yonghui.cn/oauth/login" id="162">
+        <title>慧资产-uat</title>
+      </bookmark>
+      <bookmark href="http://gitlab.yonghui.cn/operation-p2a" id="163">
+        <title>大科技部-工程到资产 / yhp2a-srm-source · GitLab</title>
+      </bookmark>
+      <bookmark href="http://portal.p2a.dev1.yonghui.cn/" id="164">
+        <title>（门户）甄云科技 - 创新型一站式采购管理平台</title>
+      </bookmark>
+      <bookmark href="https://v.yonghui.cn/por/service.csp" id="165">
+        <title>vpn</title>
+      </bookmark>
+      <bookmark href="http://hzerodevb.saas.hand-china.com/oauth/login?type=account&amp;username=admin" id="197">
+        <title>资产产品</title>
+      </bookmark>
+      <bookmark href="http://sit.workflow.sitgw.yonghui.cn/swagger-ui.html#/2001338388202142796931243259682545437197326222638121153" id="198">
+        <title>Swagger UI 工作流TEST</title>
+      </bookmark>
+      <bookmark href="http://dev.workflow.devgw.yonghui.cn/swagger-ui.html" id="199">
+        <title>Swagger UI 工作流</title>
+      </bookmark>
+      <bookmark href="https://github.com/alibaba/otter" id="200">
+        <title>GitHub - alibaba/otter: 阿里巴巴分布式数据库同步系统(解决中美异地机房)</title>
+      </bookmark>
+      <bookmark href="http://kibana-dev.kfitwork.yonghui.cn/s/p2a/app/kibana#/discover?_g=(refreshInterval:(pause:!t,value:0),time:(from:now-6h,to:now))&amp;_a=(columns:!(message),interval:auto,query:(language:kuery,query:&apos;&apos;),sort:!(&apos;@timestamp&apos;,desc))" id="201">
+        <title>Kibana-dev</title>
+      </bookmark>
+      <bookmark href="http://11111.pc-mid-p.dev1.yonghui.cn/?backUrl=http://11111.pc-mid-p.dev1.yonghui.cn/role_management" id="202">
+        <title>用户中心</title>
+      </bookmark>
+      <bookmark href="https://bizcharts.net/products/bizCharts/demo" id="203">
+        <title>Bizcharts-基于商业场景下的数据可视化解决方案</title>
+      </bookmark>
+      <bookmark href="http://p2a-uat.gateway.sitgw.yonghui.cn/swagger/swagger-ui.html#!/Saga/pagingQueryUsingGET" id="204">
+        <title>Swagger UI uat</title>
+      </bookmark>
+      <bookmark href="http://10.214.150.11:3000/d/WeCBiz0Zz/k8s-podxin-xi?orgId=6&amp;refresh=10s&amp;var-cluster=P2A-PRE&amp;var-node=All&amp;var-namespace=p2a-uat&amp;var-pod=yhp2a-srm-mdm-cf486-7d685b6bc6-xdpxd" id="205">
+        <title>K8s POD信息 - Grafana</title>
+      </bookmark>
+    </folder>
+  </folder>
+</folder>
+<folder id="3">
+  <title>问题解决</title>
+  <bookmark href="https://www.cnblogs.com/edisonfeng/p/3571870.html" id="16">
+    <title>java对redis的基本操作 - edisonfeng - 博客园</title>
+  </bookmark>
+  <bookmark href="http://www.kendoui.io/examples/index.html" id="17">
+    <title>KendoUI官方示例 | 国内最新最全的KendoUI官方示例文档、使用案例</title>
+  </bookmark>
+  <bookmark href="http://www.ansible.com.cn/docs/intro_installation.html#githubansible" id="18">
+    <title>Installation — 国内最专业的Ansible中文官方学习手册</title>
+  </bookmark>
+  <bookmark href="http://demos.telerik.com/kendo-ui/" id="19">
+    <title>HTML5 and JavaScript widgets integrated with AngularJS | Kendo UIÂ® Demos</title>
+  </bookmark>
+  <bookmark href="http://c.biancheng.net/cpp/view/6995.html" id="20">
+    <title>几种常见的Shell_C语言中文网</title>
+  </bookmark>
+  <bookmark href="https://www.douban.com/note/75797151/" id="21">
+    <title>mac终端命令大全介绍</title>
+  </bookmark>
+  <bookmark href="http://blog.sina.com.cn/s/blog_78106bb1010108oh.html" id="22">
+    <title>sql各种查询技巧_BiaoLoveDan_新浪博客</title>
+  </bookmark>
+  <bookmark href="http://doc.redisfans.com/key/index.html" id="23">
+    <title>Key（键） — Redis 命令参考</title>
+  </bookmark>
+  <bookmark href="http://blog.csdn.net/qq_19707521/article/details/70676213" id="24">
+    <title>Redis.config配置详解 - _yuki_ - CSDN博客</title>
+  </bookmark>
+  <bookmark href="http://www.redis.net.cn/order/" id="25">
+    <title>redis命令手册</title>
+  </bookmark>
+  <bookmark href="http://www.cnblogs.com/LiZhiW/p/4851631.html" id="113">
+    <title>02.Redis主从集群的Sentinel配置 - 技术江湖-小焕 - 博客园</title>
+  </bookmark>
+  <bookmark href="http://www.cnblogs.com/laov/p/3541414.html#zhiling" id="114">
+    <title>【Linux】Linux中常用操作命令 - 大牛笔记 - 博客园</title>
+  </bookmark>
+  <bookmark href="https://gitee.com/hep-tech-lab/common-util" id="115">
+    <title>HAND-EC-LAB/common-utils - 码云 Gitee.com</title>
+  </bookmark>
+  <bookmark href="http://docs.saas.hand-china.com/docs/hap-dev/zh_CN/latest/01.getting_start/01_git/index.html" id="116">
+    <title>1.1. Git 使用 — HAP Dev Guide 1.0.1 文档</title>
+  </bookmark>
+  <bookmark href="http://www.itmayiedu.com/front/couinfo/87/531" id="117">
+    <title>世上最全SpringBoot视频教程视频教程-蚂蚁课堂</title>
+  </bookmark>
+  <bookmark href="https://sourceforge.net/projects/itext/?source=typ_redirect" id="118">
+    <title>iText®, a JAVA PDF library | SourceForge.net</title>
+  </bookmark>
+  <bookmark href="http://www.itmayiedu.com/front/couinfo/87/542" id="119">
+    <title>世上最全SpringBoot视频教程视频教程-蚂蚁课堂</title>
+  </bookmark>
+  <bookmark href="https://docs.telerik.com/kendo-ui/api/javascript/data/datasource" id="120">
+    <title>Configuration, methods and events of the Kendo DataSource component.</title>
+  </bookmark>
+  <bookmark href="https://www.cnblogs.com/cvst/p/5822373.html" id="121">
+    <title>Java 常见异常种类 - 大神不解释 - 博客园</title>
+  </bookmark>
+  <bookmark href="http://blog.csdn.net/u010256841/article/details/45219107" id="122">
+    <title>一站式解决mac os 80端口占用问题 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="http://blog.csdn.net/jacky_2015/article/details/53064037" id="166">
+    <title>系统反复挂掉，都是tomcat连接池没配置好惹的祸 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="http://172.30.2.86:4000/jvm/gauges?agent-id=hap1&amp;from=1516603200000&amp;to=1516605240000" id="167">
+    <title>JVM · Glowroot</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/abcwywht/article/details/77991868" id="168">
+    <title>Java8 Stream常用方法 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="http://www.runoob.com/java/java8-new-features.html" id="169">
+    <title>Java 8 新特性 | 菜鸟教程</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/qq_27093465/article/details/52918873" id="170">
+    <title>IntelliJ IDEA 详细图解最常用的配置 ，适合刚刚用的新人。 - 请叫我大师兄 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://www.cnblogs.com/cynthia-wuqian/p/5226516.html" id="171">
+    <title>mac node版本管理 - Cynthia娆墨旧染 - 博客园</title>
+  </bookmark>
+  <bookmark href="https://www.cnblogs.com/azhen/p/7975800.html" id="172">
+    <title>brew 基本使用方法 - 晚睡的阿振 - 博客园</title>
+  </bookmark>
+  <bookmark href="https://docs.open.alipay.com/204/105297/" id="173">
+    <title>开放平台文档中心</title>
+  </bookmark>
+</folder>
+<folder id="4">
+  <title>Redis</title>
+  <bookmark href="https://blog.csdn.net/u011277123/article/details/55002024" id="26">
+    <title>redis集群主流架构方案分析 - u011277123的博客 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/rosanu_blog/article/details/68066756" id="27">
+    <title>redis集群（Sharding）和在线扩容（Pre-Sharding） - CTO成长之路——Rosanu - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/truelove12358/article/details/79612954" id="28">
+    <title>Redis cluster集群：原理及搭建 - MayMatrix 的博客 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/guying4875/article/details/79044012" id="29">
+    <title>redis分布式集群搭建方式 - guying4875的专栏 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/shmnh/article/details/72868328" id="30">
+    <title>redis sharding方案 - 远古大猛犸 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/samxx8/article/details/53096682" id="31">
+    <title>redis cluster管理工具redis-trib.rb详解 - 可克技术 - CSDN博客</title>
+  </bookmark>
+  <bookmark href="https://blog.csdn.net/u010963948/article/details/78963572" id="32">
+    <title>Redis详解之-集群方案：高性能（使用原生Redis Cluster）（四） - 南北雪树的专栏 - CSDN博客</title>
+  </bookmark>
+</folder>
+<folder id="5">
+  <title>甄云</title>
+  <folder id="33">
+    <title>项目管理</title>
+    <folder id="39">
+      <title>艾杰旭</title>
+      <bookmark href="https://t-agc-purchaser.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Ft-agc-purchaser.cn-1.going-link.com%2Fmdbc%2Fconfig-center%2Fstrategy%2Froute%2Fview%3Fpath%3D%2Fmdbc%2Fconfig-center%2Fstrategy%2Fdetail%2F219949191085550986%26readOnly%3Dfalse" id="79">
+        <title>艾杰旭prod</title>
+      </bookmark>
+      <bookmark href="https://dev-t-agc-purchaser.sandbox.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fdev-t-agc-purchaser.sandbox.cn-1.going-link.com%2Ftgpd%2Fpage-runtime%2Fpcm_con_header%2Fpcm_con.function.con_workbench.object.pcm_con_header%2Flist%2Fcon_workbench" id="80">
+        <title>艾杰旭dev</title>
+      </bookmark>
+    </folder>
+    <folder id="40">
+      <title>科大能通</title>
+      <bookmark href="https://dev-t-usteu-supplier.sandbox.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fdev-t-usteu-supplier.sandbox.cn-1.going-link.com%2F" id="81">
+        <title>dev沙盒-supplier</title>
+      </bookmark>
+      <bookmark href="https://dev-t-usteu-purchaser.sandbox.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fdev-t-usteu-purchaser.sandbox.cn-1.going-link.com%2F" id="82">
+        <title>dev沙盒-pur</title>
+      </bookmark>
+      <bookmark href="https://docs.qq.com/sheet/DRmtUWXZTZ3FncmtN?tab=7vcax3" id="83">
+        <title>科大能通-UAT计划</title>
+      </bookmark>
+      <bookmark href="https://docs.qq.com/sheet/DRmhjZGJMSEdCUENX?tab=ck95ey" id="84">
+        <title>科大能通——上线前数据收集清单</title>
+      </bookmark>
+      <bookmark href="https://t-usteu-purchaser.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Ft-usteu-purchaser.cn-1.going-link.com%2Ftgpd%2Fpage-runtime%2Fmdm_uom_md%2Fmdm_uom.function.uom_list.object.mdm_uom_md%2Flist%2Fuom_list" id="85">
+        <title>天工-prod-pur</title>
+      </bookmark>
+    </folder>
+    <folder id="41">
+      <title>雷克萨斯</title>
+      <bookmark href="https://dev-srm-lexus-developer.sandbox.cn-1.going-link.com/msbx/change-set-input/management" id="86">
+        <title>dev - 天工</title>
+      </bookmark>
+      <bookmark href="https://srm-lexus-developer.cn-1.going-link.com/tgo/sql-translate" id="87">
+        <title>天工-prod</title>
+      </bookmark>
+    </folder>
+    <folder id="42">
+      <title>贝斯美</title>
+      <folder id="88">
+        <title>新建文件夹</title>
+      </folder>
+      <bookmark href="https://dev-srm-bsmchem-developer.sandbox.cn-1.going-link.com/" id="89">
+        <title>天工</title>
+      </bookmark>
+    </folder>
+    <folder id="43">
+      <title>周黑鸭</title>
+      <bookmark href="https://dev-srm-zhy-developer.sandbox.cn-1.going-link.com/mdst/dev-workbench/management?type=mine" id="90">
+        <title>开发工作台 - 天工</title>
+      </bookmark>
+    </folder>
+    <folder id="44">
+      <title>临榆炸鸡</title>
+      <bookmark href="https://srm-ylzj-developer.cn-1.going-link.com/msbx/change-set-output/management" id="91">
+        <title>天工-prod</title>
+      </bookmark>
+      <bookmark href="https://dev-srm-ylzj-developer.sandbox.cn-1.going-link.com/" id="92">
+        <title>天工-dev</title>
+      </bookmark>
+      <bookmark href="https://dev-srm-ylzj-supplier.sandbox.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fdev-srm-ylzj-supplier.sandbox.cn-1.going-link.com%2F" id="93">
+        <title>天工-沙盒dev-sup</title>
+      </bookmark>
+    </folder>
+    <folder id="45">
+      <title>乐居</title>
+      <bookmark href="https://devkf-srm-letright-developer.sandbox.cn-1.going-link.com/" id="94">
+        <title>沙盒dev</title>
+      </bookmark>
+      <bookmark href="https://devkf-srm-letright-supplier.sandbox.cn-1.going-link.com/wkbc/role-workbench/list" id="95">
+        <title>沙盒dev-sup</title>
+      </bookmark>
+      <bookmark href="https://devkf-srm-letright-supplier.sandbox.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fdevkf-srm-letright-supplier.sandbox.cn-1.going-link.com%2Ftgpd%2Fpage-runtime%2Fpo_po_header%2Fpo_po.function.po_workbench.object.po_po_header%2Fview%2Fpo_detail%2F257645433672728644%3FbackPage%3D%252Ftgpd%252Fpage-runtime%252Fpo_po_header%252Fpo_po.function.po_workbench.object.po_po_header%252Flist%252Fpo_workbench%26businessCategoryCode%3Ddefault%26realObjectCode%3Dpo_po_header%26realParentPageCode%3Dpo_po.function.po_workbench.object.po_po_header%26sActId%3D_dv21w87d%26sPageId%3D150179351357849600" id="96">
+        <title>天工-sup</title>
+      </bookmark>
+      <bookmark href="https://srm-letright-purchaser.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Fsrm-letright-purchaser.cn-1.going-link.com%2Frorg%2Ftenant-structure" id="97">
+        <title>prod</title>
+      </bookmark>
+    </folder>
+    <folder id="46">
+      <title>普渡</title>
+      <bookmark href="https://dev-t-pudu-developer.sandbox.cn-1.going-link.com/mdst/dev-workbench/management?type=mine" id="98">
+        <title>普渡dev</title>
+      </bookmark>
+    </folder>
+    <folder id="47">
+      <title>图达通</title>
+      <bookmark href="https://dev-srm-seyond-developer.sandbox.cn-1.going-link.com/" id="99">
+        <title>天工</title>
+      </bookmark>
+    </folder>
+    <folder id="48">
+      <title>信质</title>
+      <bookmark href="https://sandbox-dev-srm-purchaser.chinaxinzhi.com/tgpd/page-runtime/po_asn_header/po_asn.function.asn_workbench_new.object.po_asn_header/list/asn_workbench_new" id="100">
+        <title>sandbox-dev-srm-purchaser.chinaxinzhi.com/tgpd/page-runtime/po_asn_header/po_asn.function.asn_workbench_new.object.po_asn_header/list/asn_workbench_new</title>
+      </bookmark>
+    </folder>
+    <folder id="236">
+      <title>闪耀现实</title>
+      <bookmark href="https://dev-srm-xreal-developer.sandbox.cn-1.going-link.com/mitf/interface-log/management" id="254">
+        <title>dev闪耀-开发</title>
+      </bookmark>
+    </folder>
+  </folder>
+  <folder id="34">
+    <title>技术</title>
+    <folder id="49">
+      <title>面试</title>
+      <bookmark href="https://www.cnblogs.com/zhuifeng523/p/12294904.html" id="101">
+        <title>85道Java微服务面试题整理（助力2020面试） - Java架构师追风 - 博客园</title>
+      </bookmark>
+      <bookmark href="https://docs.qq.com/sheet/DRExNeWhSaXNqTnBn?tab=BB08J2" id="102">
+        <title>【甄云】研发面试记录表</title>
+      </bookmark>
+      <bookmark href="https://www.qingsuyun.com/site/exam/exam" id="103">
+        <title>轻速云培训考试平台</title>
+      </bookmark>
+    </folder>
+    <bookmark href="https://open-gitlab.going-link.com/dashboard/projects" id="50">
+      <title>Projects · Dashboard · GitLab</title>
+    </bookmark>
+    <bookmark href="http://doc.isrm.going-link.com/#/zh-CN/%E5%BC%80%E5%8F%91%E6%96%87%E6%A1%A3/%E5%BC%80%E5%8F%91%E8%BF%9B%E9%98%B6/%E5%BC%80%E5%8F%91%E7%AE%A1%E7%90%86/%E4%BA%8C%E5%BC%80%E6%9C%8D%E5%8A%A1%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83?id=%e4%ba%8c%e5%bc%80%e6%9c%8d%e5%8a%a1%e7%89%88%e6%9c%ac%e5%8f%91%e5%b8%83" id="51">
+      <title>甄云科技-开发文档</title>
+    </bookmark>
+    <bookmark href="https://noneprod-glowroot.going-link.net/transaction/average" id="52">
+      <title> Glowroot-dev/test</title>
+    </bookmark>
+    <bookmark href="https://glowroot.going-link.net/transaction/average?agent-rollup-id=PROD::&amp;transaction-type=Web" id="53">
+      <title>Glowroot prod</title>
+    </bookmark>
+    <bookmark href="https://pt-glowroot.going-link.net/transaction/average" id="54">
+      <title>Glowroot pt</title>
+    </bookmark>
+    <bookmark href="https://noneprod-mqconsole.going-link.net/#/" id="55">
+      <title>RocketMq-dev-test</title>
+    </bookmark>
+    <bookmark href="https://dev-mqconsole.going-link.net/#/message" id="56">
+      <title>RocketMq-console-ng-dev</title>
+    </bookmark>
+    <bookmark href="https://test-mqconsole.going-link.net/#/message" id="57">
+      <title>RocketMq-console-test</title>
+    </bookmark>
+    <bookmark href="https://mqconsole.going-link.net/#/" id="58">
+      <title>RocketMq-prod</title>
+    </bookmark>
+    <bookmark href="https://apollo.going-link.net/config.html?#/appid=srm-mdm" id="127">
+      <title>Apollo配置中心</title>
+    </bookmark>
+    <bookmark href="https://www.apifox.cn/web/project/1127648" id="128">
+      <title>apifox</title>
+    </bookmark>
+    <bookmark href="https://logs-test.going-link.net/login?next=%2F" id="129">
+      <title>Kibana-dev</title>
+    </bookmark>
+    <bookmark href="http://logs.going-link.net/app/kibana#/home?_g=()" id="130">
+      <title>Kibana-prod</title>
+    </bookmark>
+    <bookmark href="https://1keeper-gateway.going-link.net/oauth/login" id="131">
+      <title>多云日志</title>
+    </bookmark>
+    <bookmark href="https://monitor.going-link.net/login" id="132">
+      <title>Grafana</title>
+    </bookmark>
+    <bookmark href="https://archery.going-link.net/sqlworkflow/" id="133">
+      <title>Archery-SQL审核查询平台</title>
+    </bookmark>
+    <bookmark href="https://multicloud-archery.going-link.net/login/" id="134">
+      <title>Archery-多云</title>
+    </bookmark>
+    <bookmark href="https://jump.going-link.com/core/auth/login/" id="135">
+      <title>JumpServer 开源堡垒机</title>
+    </bookmark>
+    <bookmark href="https://gateway.dev.isrm.going-link.com/swagger/swagger-ui.html#/" id="174">
+      <title>Swagger UI-dev</title>
+    </bookmark>
+    <bookmark href="https://doc.going-link.net/#/" id="175">
+      <title>研发中心文档平台</title>
+    </bookmark>
+    <bookmark href="https://assist.dev.isrm.going-link.com/login" id="176">
+      <title>甄云科技-链路扫描</title>
+    </bookmark>
+    <bookmark href="https://www.json.cn/" id="177">
+      <title>JSON在线解析及格式化验证 - JSON.cn</title>
+    </bookmark>
+    <bookmark href="https://seed.going-link.com/oauth/?from_wecom=1" id="178">
+      <title>配置迁移平台2.0</title>
+    </bookmark>
+    <bookmark href="https://jenkins.going-link.net/login?from=%2F" id="179">
+      <title>登录 [Jenkins]</title>
+    </bookmark>
+    <bookmark href="https://fastthread.io/" id="180">
+      <title>Smart Java thread dump analyzer - thread dump analysis in seconds</title>
+    </bookmark>
+    <bookmark href="https://logs-new.going-link.net/login?next=%2F" id="181">
+      <title>新日志平台logs-new</title>
+    </bookmark>
+    <bookmark href="https://navigate.going-link.net/" id="182">
+      <title>甄云开发者导航</title>
+    </bookmark>
+    <bookmark href="https://www.ssformat.com/" id="233">
+      <title>MyBatis SQL日志格式化工具</title>
+    </bookmark>
+    <bookmark href="http://10.2.101.40:19090/graph?g0.expr=avg(container_cpu_cfs_throttled_periods_total%7Bpod%3D~%22srm-script-con.*%22%2Ccontainer!%3D%22%22%7D)by(pod)&amp;g0.tab=0&amp;g0.stacked=0&amp;g0.range_input=1h" id="234">
+      <title>Prometheus Time Series Collection and Processing Server</title>
+    </bookmark>
+  </folder>
+  <folder id="35">
+    <title>天工</title>
+    <bookmark href="https://t-tiangong-developer.saas-dev.cn-1.going-link.com/" id="59">
+      <title>天工develop dev</title>
+    </bookmark>
+    <bookmark href="https://t-tiangong-developer.paas-dev.cn-1.going-link.com/" id="60">
+      <title>天工admiin  dev</title>
+    </bookmark>
+    <bookmark href="https://t-tiangong-developer.saas-dev.cn-1.going-link.com/" id="61">
+      <title>天工业务端DEV</title>
+    </bookmark>
+    <bookmark href="https://t-test1217-developer.saas-dev.cn-1.going-link.com/" id="62">
+      <title>dev测试租户</title>
+    </bookmark>
+    <bookmark href="https://signin-cn-shanghai.alibabacloudsso.com/zhenyun-tech/login#/main" id="63">
+      <title>日志CloudSSO 登录页面</title>
+    </bookmark>
+    <bookmark href="https://archery.cn-saas-1.tygo.going-link.net/sqlquery/" id="64">
+      <title>天工archery</title>
+    </bookmark>
+    <bookmark href="https://tiangong-help-center.going-link.com/paas/introduction/" id="65">
+      <title>天工文档</title>
+    </bookmark>
+    <bookmark href="https://t-tiangong-developer.saas-dev.cn-1.going-link.com/public/login?redirect_uri=https%3A%2F%2Ft-tiangong-developer.saas-dev.cn-1.going-link.com%2F" id="66">
+      <title>天工dev-SaaS</title>
+    </bookmark>
+    <bookmark href="https://underscorejs.github.net.cn/#last" id="67">
+      <title>Underscore.js中文网</title>
+    </bookmark>
+    <bookmark href="https://momentjs.cn/" id="68">
+      <title>Moment.js 中文网</title>
+    </bookmark>
+  </folder>
+  <folder id="36">
+    <title>盘古</title>
+    <bookmark href="https://dev.isrm.going-link.com/oauth/" id="69">
+      <title>甄云科技-dev</title>
+    </bookmark>
+    <bookmark href="https://zhenyun.dev.isrm.going-link.com/app/public/home?isNeedCaptcha=true" id="70">
+      <title>甄云科技-dev-uuap</title>
+    </bookmark>
+    <bookmark href="https://test.isrm.going-link.com/oauth/" id="71">
+      <title>甄云科技-test</title>
+    </bookmark>
+    <bookmark href="https://isrm.going-link.com/oauth/" id="72">
+      <title>甄云科技-prod</title>
+    </bookmark>
+    <bookmark href="https://sn00000699.stage.isrm.going-link.com/oauth/?type=account" id="73">
+      <title>数字化采购提供者-PRE</title>
+    </bookmark>
+    <bookmark href="https://demo.isrm.going-link.com/oauth/" id="74">
+      <title>demo环境</title>
+    </bookmark>
+    <bookmark href="https://poc2.demo.isrm.going-link.com/app/swbh/role-workbench/list" id="75">
+      <title>NTT demo</title>
+    </bookmark>
+    <bookmark href="https://open-console.going-link.com/#/projects?id=1&amp;name=%E7%94%84%E4%BA%91%E7%A7%91%E6%8A%80&amp;organizationId=1&amp;type=organization" id="76">
+      <title>C7N</title>
+    </bookmark>
+    <bookmark href="https://www.processon.com/diagrams" id="77">
+      <title>ProcessOn - 我的文件</title>
+    </bookmark>
+    <bookmark href="https://sso.going-link.com/auth/realms/going-link/protocol/openid-connect/auth?client_id=ecology-prod&amp;response_type=code&amp;nonce=1654503168292&amp;redirect_uri=https://eip.going-link.com/login/Login.jsp" id="78">
+      <title>甄云OA</title>
+    </bookmark>
+    <bookmark href="https://1keeper.going-link.net/oplog/search/list" id="136">
+      <title>甄云监控平台</title>
+    </bookmark>
+    <bookmark href="https://logs.going-link.net/app/kibana#/discover?_g=(refreshInterval:(pause:!t,value:0),time:(from:now-15h,to:now))&amp;_a=(columns:!(message),index:&apos;589d9640-65a3-11ec-ada3-5f64981548c4&apos;,interval:auto,query:(language:kuery,query:&apos;%22iJqtLBxX%22%20AND%20%22batchImportPrForErp%22&apos;),sort:!(&apos;@timestamp&apos;,desc))" id="137">
+      <title>Discover - Kibana</title>
+    </bookmark>
+    <bookmark href="https://youshu-dev.going-link.com/dash/folder/201?rid=1938&amp;did=4400" id="138">
+      <title>迭代报告 - 甄云科技</title>
+    </bookmark>
+    <bookmark href="https://bi-prod.going-link.com/dash/login1?redirectPath=%2Fdash%2Ffolder%2F680%3Frid%3D6658" id="139">
+      <title>甄云科技-有数prod</title>
+    </bookmark>
+    <bookmark href="https://assist.dev.isrm.going-link.com/" id="140">
+      <title>多云远程-研发协同平台</title>
+    </bookmark>
+    <bookmark href="https://going-link.yqcloud.com/#/itsm/workspace?portal=true&amp;tenantId=304661059980095488&amp;fid=304661315777986560" id="141">
+      <title>门户 - 甄云科技 - YQCloud | 智能云服务管理平台</title>
+    </bookmark>
+  </folder>
+  <bookmark href="http://47.96.188.19:8000/vue3/login" id="37">
+    <title>SRM智能助手</title>
+  </bookmark>
+  <bookmark href="https://ops.saas-dev.cn-1.going-link.com/" id="38">
+    <title>天工ops-日志管理</title>
+  </bookmark>
+</folder>
+<folder id="123">
+  <title>其他</title>
+  <folder id="183">
+    <title>其他书签</title>
+    <bookmark href="http://xclient.info/" id="206">
+      <title>精品MAC应用分享</title>
+    </bookmark>
+    <bookmark href="http://172.30.2.86:15601/app/kibana#/discover?_g=(refreshInterval:(display:Off,pause:!f,value:0),time:(from:%272017-07-17T16:00:00.000Z%27,mode:absolute,to:%272017-07-18T16:00:00.000Z%27))&amp;_a=(columns:!(_source),index:%27oms-prod-hap-*%27,interval:auto,query:(query_string:(analyze_wildcard:!t,query:%27*%27)),sort:!(%27@timestamp%27,desc))" id="207">
+      <title>Kibana</title>
+    </bookmark>
+    <bookmark href="http://localhost:8091/" id="208">
+      <title>优衣库订单管理系统</title>
+    </bookmark>
+    <bookmark href="http://www.fanjian.net/latest" id="209">
+      <title>犯贱志 - 一个有内涵的网站</title>
+    </bookmark>
+    <bookmark href="https://edu.aliyun.com/certification/cldt02?utm_content=m_30791" id="210">
+      <title>阿里巴巴编码规范-阿里云大学</title>
+    </bookmark>
+    <bookmark href="http://bbs.ngacn.cc/" id="211">
+      <title>NGA玩家社区</title>
+    </bookmark>
+    <bookmark href="http://172.30.5.135:4000/login" id="212">
+      <title>Login · Glowroot</title>
+    </bookmark>
+    <bookmark href="https://jsfiddle.net/" id="213">
+      <title>Create a new fiddle - JSFiddle</title>
+    </bookmark>
+    <bookmark href="http://www.iconpng.com/icon/55183" id="214">
+      <title>database icon 超大黑色Windows8 Metro风格电脑桌面图标集 IconPng.com 爱看图标网</title>
+    </bookmark>
+    <bookmark href="https://www.kujiale.com/huxing/flash?kpm=9V8.Bng.7cc6191" id="215">
+      <title>户型工具_酷家乐</title>
+    </bookmark>
+    <bookmark href="http://www.osta.org.cn/" id="237">
+      <title>国家职业资格工作网</title>
+    </bookmark>
+    <bookmark href="http://pan.hand-china.com/owncloud/index.php/s/Eqj5m2IWPMpEQV4" id="238">
+      <title>文件 - HAND Cloud</title>
+    </bookmark>
+    <bookmark href="http://hkms.hand-china.com/sys/ftsearch/searchBuilder.do?method=search#&amp;queryString=hap&amp;newLUI=true&amp;searchFields=attachment&amp;outKeyword=&amp;pageno=1&amp;docFileType=pdf%3B" id="239">
+      <title>全系统搜索</title>
+    </bookmark>
+    <bookmark href="http://blog.sina.com.cn/s/blog_4adc4b090102w4w6.html" id="240">
+      <title>大数据量导出Excel的方案 java 大excel文件_杭州丁俊_新浪博客</title>
+    </bookmark>
+    <bookmark href="https://josh-persistence.iteye.com/blog/2080754" id="241">
+      <title>五、Java内存数据库实践之深入浅出Redis - Jedis分布式（Sharding/Sharded) - Josh_Persistence - ITeye博客</title>
+    </bookmark>
+    <bookmark href="https://www.2cto.com/kf/201608/533723.html" id="242">
+      <title>Quartz 2.2 的实现原理和运行过程 - 软件开发其他 - 红黑联盟</title>
+    </bookmark>
+    <bookmark href="https://www.qzone.cc/skin/qinglv/424162.html" id="243">
+      <title>七七：不静-情侣壁纸-Q友乐园</title>
+    </bookmark>
+  </folder>
+  <folder id="184">
+    <title>技术文档</title>
+    <bookmark href="https://docs.telerik.com/kendo-ui/api/javascript/ui/grid" id="216">
+      <title>Configuration, methods and events of Kendo UI Grid</title>
+    </bookmark>
+    <bookmark href="http://www.fontawesome.com.cn/" id="217">
+      <title>Font Awesome 中文网 – | 字体图标</title>
+    </bookmark>
+    <bookmark href="https://demos.telerik.com/kendo-ui/" id="218">
+      <title>HTML5 and JavaScript widgets integrated with AngularJS | Kendo UI® Demos</title>
+    </bookmark>
+    <bookmark href="https://www.jianshu.com/p/dcab2df0a105" id="219">
+      <title>liquibase Groovy脚本用法示例 - 简书</title>
+    </bookmark>
+    <bookmark href="https://blog.csdn.net/weixin_40753536/article/details/81285046" id="220">
+      <title>SpringBoot注解最全详解(整合超详细版本) - 浩瀚星空 - CSDN博客</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/yjmyzz/p/3941043.html" id="221">
+      <title>maven学习（下）利用Profile构建不同环境的部署包 - 菩提树下的杨过 - 博客园</title>
+    </bookmark>
+    <bookmark href="http://www.pianshen.com/article/547680944/" id="222">
+      <title>27、oauth2四种授权模式认证流程 - 程序员大本营</title>
+    </bookmark>
+    <bookmark href="https://www.jianshu.com/p/38aa4b2ede65" id="223">
+      <title>springboot集成单点登录踩坑 - 简书</title>
+    </bookmark>
+    <bookmark href="https://blog.csdn.net/itguangit/article/details/78624196" id="224">
+      <title>(2条消息)java8实战四:使用流--Stream - 只有变秃 才能变强 - CSDN博客</title>
+    </bookmark>
+    <bookmark href="https://www.jianshu.com/p/aa1361a56ace?utm_campaign=maleskine&amp;utm_content=note&amp;utm_medium=seo_notes&amp;utm_source=recommendation" id="225">
+      <title>附录：application.properties属性大全 - 简书</title>
+    </bookmark>
+    <bookmark href="https://github.com/baomidou/dynamic-datasource-spring-boot-starter" id="244">
+      <title>GitHub - baomidou/dynamic-datasource-spring-boot-starter: dynamic datasource for springboot 多数据源 动态数据源</title>
+    </bookmark>
+    <bookmark href="https://wwwiteye.iteye.com/blog/2152240" id="245">
+      <title>Java主线程等待子线程、线程池运行完成 - 那些年我们一起上过的项目 - ITeye博客</title>
+    </bookmark>
+    <bookmark href="https://help.aliyun.com/knowledge_detail/54325.html" id="246">
+      <title>消息队列 RocketMQ 客户端如何设置消费线程数？_配置相关_常见问题_常见问题_消息队列 RocketMQ-阿里云</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/tufujie/p/9413852.html" id="247">
+      <title>MySQL Explain详解 - 杰克思勒(Jacksile) - 博客园</title>
+    </bookmark>
+    <bookmark href="https://www.jb51.net/article/53106.htm" id="248">
+      <title>Mysql存储过程循环内嵌套使用游标示例代码_Mysql_脚本之家</title>
+    </bookmark>
+    <bookmark href="https://www.jianshu.com/p/de2209161358" id="249">
+      <title>IDEA 2019/2018 安装破解激活 - 简书</title>
+    </bookmark>
+    <bookmark href="https://blog.csdn.net/jlh912008548/article/details/79768889" id="250">
+      <title>(1条消息)Java线上应用故障排查之一：高内存占用 - ja.rome</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/haha-9527/p/10463466.html" id="251">
+      <title>k8s与Docker有啥关系 - HAHA小轩 - 博客园</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/jie1521/p/10286604.html" id="252">
+      <title>Linux环境yum,安装MySQL - 心、累 - 博客园</title>
+    </bookmark>
+    <bookmark href="https://blog.csdn.net/WZH577/article/details/109562786" id="253">
+      <title>JVM系列之常用参数的查看和设置_查看jar的jvm参数值-CSDN博客</title>
+    </bookmark>
+    <bookmark href="https://www.cnblogs.com/ydswin/p/18067146" id="255">
+      <title>Prometheus常用exporter及其常用监控指标 - dashery - 博客园</title>
+    </bookmark>
+  </folder>
+  <folder id="185">
+    <title>技术工具</title>
+    <bookmark href="http://www.runoob.com/try/try.php?filename=tryhtml_th_rowspan" id="226">
+      <title>菜鸟教程在线编辑器</title>
+    </bookmark>
+    <bookmark href="https://xn--ehqx7tcnnope.live/#/dashboard" id="227">
+      <title>三毛机场</title>
+    </bookmark>
+    <bookmark href="https://hardbin.com/ipfs/bafybeih65no5dklpqfe346wyeiak6wzemv5d7z2ya7nssdgwdz4xrmdu6i/" id="228">
+      <title>激活IDEASome keys for testing - jetbra.in</title>
+    </bookmark>
+    <bookmark href="https://zhile.io/2020/11/18/jetbrains-eval-reset-deprecated.html?__cf_chl_rt_tk=fVQngnnsRZKlWR2kt4sdD6RdSYjRaWwaIpOjxaS9sf4-1726192339-0.0.1.1-4991" id="229">
+      <title>Just a moment...</title>
+    </bookmark>
+  </folder>
+  <folder id="186">
+    <title>软件下载</title>
+    <bookmark href="http://xclient.info/?t=37322f7fe28611e4901603c3605532f752c2bbcc" id="230">
+      <title>精品MAC应用分享</title>
+    </bookmark>
+    <bookmark href="https://www.ghxi.com/category/all/pcsoft/pic" id="231">
+      <title>图像处理 - 果核剥壳</title>
+    </bookmark>
+    <bookmark href="http://www.sdifen.com/" id="232">
+      <title>史蒂芬周的博客 | 软硬兼施，娱乐共享</title>
+    </bookmark>
+  </folder>
+  <bookmark href="https://chat.openai.com/" id="187">
+    <title>聊天GPT</title>
+  </bookmark>
+  <bookmark href="https://linux.do/" id="188">
+    <title>欢迎来到 LINUX DO！👋 - 运营反馈 - LINUX DO</title>
+  </bookmark>
+  <bookmark href="https://prpr.96110.cn.com/" id="189">
+    <title>门户首页 - prprCloud</title>
+  </bookmark>
+  <bookmark href="https://chat.deepseek.com/" id="190">
+    <title>DeepSeek - 探索未至之境</title>
+  </bookmark>
+  <bookmark href="http://localhost/knowledge" id="191">
+    <title>RAGFlow</title>
+  </bookmark>
+  <bookmark href="https://go.naodai.org/Software" id="192">
+    <title>Software | 瓜子云盘</title>
+  </bookmark>
+  <bookmark href="https://tool.hiofd.com/aes-encrypt-online/" id="235">
+    <title>在线AES加密工具 - 在线工具网</title>
+  </bookmark>
+</folder>
+</xbel>
